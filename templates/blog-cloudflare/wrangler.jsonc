@@ -1,27 +1,28 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "my-emdash-site",
+	"name": "okcatman-emdash-site-20260416",
 	"main": "./src/worker.ts",
 	"compatibility_date": "2026-02-24",
-	"compatibility_flags": ["nodejs_compat"],
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "my-emdash-site",
-			// Run `wrangler d1 create my-emdash-site` and paste the real ID here for deploy
-			"database_id": "local",
+			"database_name": "okcatman-emdash-site-20260416",
+			"database_id": "b793bba0-166e-41dc-9896-2bb264fa8c59",
 		},
 	],
 	"r2_buckets": [
 		{
+			"bucket_name": "okcatman-emdash-media-20260416",
 			"binding": "MEDIA",
-			"bucket_name": "my-emdash-media",
 		},
 	],
 	// Worker Loader for plugin sandboxing
-	"worker_loaders": [
-		{
-			"binding": "LOADER",
-		},
-	],
+	// "worker_loaders": [
+	// 	{
+	// 		"binding": "LOADER",
+	// 	},
+	// ],
 }
